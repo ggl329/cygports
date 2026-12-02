@@ -1,5 +1,5 @@
 category: Python
-build-depends: cygport python39-cython python312-cython
+build-depends: cygport python-extract-requires python39-cython python312-cython
 sdesc: "Self-contained cryptographic library for Python"
 ldesc: "PyCryptodome is a self-contained Python package of low-level cryptographic primitives.
 
